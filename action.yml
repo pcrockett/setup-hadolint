@@ -5,10 +5,10 @@ description: 'Installs hadolint in your GitHub workflows'
 inputs:
   version:
     description: 'Version to install, ex: 2.14.0'
-    default: '2.15.1'
+    default: '2.16.1'
   checksum:
     description: 'SHA256 checksum of download artifact'
-    default: 'c7187db94eeeeca956519a6af171adc31453941a1e777961f6e680f697c8c507'
+    default: 'a61d39d96e6567f80066a978f37374116392ebae7024f1e09130eb1c96402244'
 
 runs:
   using: "composite"
